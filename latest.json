@@ -1,1 +1,1 @@
-{"asset_url":"https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.1/WDF.exe","notes":"v1.98.1 界面归并：更新控件挪标题栏右侧，剪贴板描述两开关归并为下拉（关闭/自动读取/提示导入），描述功能横排","sha256":"4bc661c329f0c8ab4175f889bcabaf7ea6825c5e09f8919d4a7f68a21f826ab8","size":16349844,"version":"1.98.1"}
+{"asset_url":"https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.3/WDF.exe","notes":"v1.98.3 自动更新改免脚本改名替换（修复点重启无反应）、界面归并（更新挪标题栏、剪贴板描述下拉、删粘贴描述）","sha256":"861f534a61877a2171f05f3d5b9d0d7ec02f78c48fc499e7fc998d579d7dd152","size":16354258,"version":"1.98.3"}
