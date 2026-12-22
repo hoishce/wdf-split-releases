@@ -1,0 +1,1 @@
+{"asset_url":"https://github.com/hoishce/wdf-split-releases/releases/download/v1.98/WDF.exe","notes":"v1.98 提效四项（校验提速/解析缓存/剪贴板提示导入/一键打开输出与复制日志）+ 写出提速三条（复制压缩流/并行压缩/libdeflate）+ 更新改走 latest.json 清单避开 GitHub API 限流","sha256":"96116f88e1ac39af23b9579826113b729536ff0802fd3870c9a41f6a69502977","size":16349646,"version":"1.98"}
