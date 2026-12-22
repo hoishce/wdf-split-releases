@@ -1,12 +1,7 @@
 {
-  "version": "1.98.6",
-  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.6/WDF.exe",
-  "size": 16360880,
-  "sha256": "2bd614d74048c2cbb695b53755b4efa03465df65bcd635b2e64aeb320522ea63",
-  "notes": "自动更新验证版"
+  "version": "1.98.7",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.7/WDF.exe",
+  "size": 16362606,
+  "sha256": "c9d93eb7e7161eb847b6461f05ae12648fe75279248541e8a410312f53ba5fb1",
+  "notes": "假数量不对修复"
 }
-
-
-
-
-
