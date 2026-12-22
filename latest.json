@@ -1,7 +1,12 @@
 {
-  "version": "1.98.5",
-  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.5/WDF.exe",
-  "size": 16361200,
-  "sha256": "2de3ddc44b53ae8b997d970921433fcfdadd488b76fed105d0e111c2528d47c9",
-  "notes": "自动更新重启环境重置+启动握手重试回滚"
+  "version": "1.98.6",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.6/WDF.exe",
+  "size": 16360880,
+  "sha256": "2bd614d74048c2cbb695b53755b4efa03465df65bcd635b2e64aeb320522ea63",
+  "notes": "自动更新验证版"
 }
+
+
+
+
+
