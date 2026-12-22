@@ -1,1 +1,7 @@
-{"asset_url":"https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.3/WDF.exe","notes":"v1.98.3 自动更新改免脚本改名替换（修复点重启无反应）、界面归并（更新挪标题栏、剪贴板描述下拉、删粘贴描述）","sha256":"861f534a61877a2171f05f3d5b9d0d7ec02f78c48fc499e7fc998d579d7dd152","size":16354258,"version":"1.98.3"}
+{
+  "version": "1.98.4",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.4/WDF.exe",
+  "size": 16357583,
+  "sha256": "87230e97dd796155b1aad5b970559690df3011341b1f1f023077ea4fb1429b99",
+  "notes": "多来源拆分排期残留行修复+写后终态孤儿扫描"
+}
