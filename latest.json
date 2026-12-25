@@ -1,8 +1,8 @@
 {
-  "version": "2.0",
-  "tag": "n2.0",
-  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.0/WDF.exe",
-  "size": 16431555,
-  "sha256": "e459ca41998de998d0cc8da1e672f085b9213dc1a48be813b5410d84536259e7",
-  "notes": "新规则工具 n2.0（更新弹窗显示 v2.0 即 n2.0）：顺序无关拆单、两种余量模式、母单五仓先拆-1；装后不能降回 v 系列，旧逻辑在界面开关切换。"
+  "version": "2.1",
+  "tag": "n2.1",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.1/WDF.exe",
+  "size": 16433913,
+  "sha256": "836d24a5dcddd2dd54d889806015a8652a8c9d7bd0750b778d9b102f4579af6b",
+  "notes": "n2.1（弹窗 v2.1）：老规则存量单继续链式拆分（模式二），新单按新规则从母单拆。"
 }
