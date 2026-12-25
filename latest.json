@@ -1,7 +1,7 @@
 {
-  "version": "1.98.8",
-  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.8/WDF.exe",
-  "size": 16371863,
-  "sha256": "4cba7e8af2142d173214d231a3f384749e114420d550a5d273922c717fb100a7",
-  "notes": "01490 取消建仓识别、取消本次建仓语义统一、TEMU0024 页签地域后缀修复、只重压缩入口"
+  "version": "1.98.9",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/v1.98.9/WDF.exe",
+  "size": 16375917,
+  "sha256": "e1531c684858a4496cc73e4deda8bb3b930d128c34913b0c614cb1949e9bf77b",
+  "notes": "AF 列颜色规则恢复：整列 AF 未建仓黄底/已建仓绿底，拆分写出时保留/补齐，不再清除。"
 }
