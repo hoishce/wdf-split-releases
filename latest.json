@@ -1,8 +1,8 @@
 {
-  "version": "2.1",
-  "tag": "n2.1",
-  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.1/WDF.exe",
-  "size": 16433913,
-  "sha256": "836d24a5dcddd2dd54d889806015a8652a8c9d7bd0750b778d9b102f4579af6b",
-  "notes": "n2.1（弹窗 v2.1）：老规则存量单继续链式拆分（模式二），新单按新规则从母单拆。"
+  "version": "2.2",
+  "tag": "n2.2",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.2/WDF.exe",
+  "size": 16440215,
+  "sha256": "b14b74b2dd15cd2d643ab25c69a81001621def546d4bf347a494f1d6b8b45c91",
+  "notes": "n2.2（弹窗 v2.2）：检查更新多路重试，代理开着仍失败的问题修复。"
 }
