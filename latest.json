@@ -1,8 +1,8 @@
 {
-  "version": "2.2",
-  "tag": "n2.2",
-  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.2/WDF.exe",
-  "size": 16440215,
-  "sha256": "b14b74b2dd15cd2d643ab25c69a81001621def546d4bf347a494f1d6b8b45c91",
-  "notes": "n2.2（弹窗 v2.2）：检查更新多路重试，代理开着仍失败的问题修复。"
+  "version": "2.3",
+  "tag": "n2.3",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.3/WDF.exe",
+  "size": 16442140,
+  "sha256": "f698cffac24f6c9c43769a59c9b75e3da46b12dfd61283f5672ea60b70397e6b",
+  "notes": "检查更新多源取最高不再误报旧版；删派生表警告日志；发货日期不合法点名留空不崩整轮；顺序核对源量逐批递减不再负数；01825 已入表点名；02235 兄弟批状态不再误停；已拆批次不再报未识别。"
 }
