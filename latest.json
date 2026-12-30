@@ -1,8 +1,8 @@
 {
-  "version": "2.3",
-  "tag": "n2.3",
-  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.3/WDF.exe",
-  "size": 16442140,
-  "sha256": "f698cffac24f6c9c43769a59c9b75e3da46b12dfd61283f5672ea60b70397e6b",
-  "notes": "检查更新多源取最高不再误报旧版；删派生表警告日志；发货日期不合法点名留空不崩整轮；顺序核对源量逐批递减不再负数；01825 已入表点名；02235 兄弟批状态不再误停；已拆批次不再报未识别。"
+  "version": "2.4",
+  "tag": "n2.4",
+  "asset_url": "https://github.com/hoishce/wdf-split-releases/releases/download/n2.4/WDF.exe",
+  "size": 16769084,
+  "sha256": "148512d60b1c00915590f357373c2a676cd875fdc92e4550c38144d587644cb5",
+  "notes": "修复部分拆分中母单和子批重复计量、完成数与库存承接及盒数同步问题。改进区域后缀识别和大清单读取，增加批次冲突提示、拆前后清单对比及保存日志。首次使用建议先用副本试拆，核对校验结果和人工项。"
 }
